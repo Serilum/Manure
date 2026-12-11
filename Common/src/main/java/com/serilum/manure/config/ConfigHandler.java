@@ -1,6 +1,6 @@
 package com.serilum.manure.config;
 
-import com.natamus.collective.config.DuskConfig;
+import com.serilum.collective.config.DuskConfig;
 import com.serilum.manure.util.Reference;
 
 import java.util.Arrays;

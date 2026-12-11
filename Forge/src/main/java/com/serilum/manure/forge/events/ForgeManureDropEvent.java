@@ -1,6 +1,6 @@
 package com.serilum.manure.forge.events;
 
-import com.natamus.collective.functions.WorldFunctions;
+import com.serilum.collective.functions.WorldFunctions;
 import com.serilum.manure.events.ManureDropEvent;
 import com.serilum.manure.util.Util;
 import net.minecraft.server.level.ServerLevel;

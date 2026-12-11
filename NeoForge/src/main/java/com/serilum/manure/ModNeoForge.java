@@ -1,7 +1,7 @@
 package com.serilum.manure;
 
-import com.natamus.collective.check.RegisterMod;
-import com.natamus.collective.check.ShouldLoadCheck;
+import com.serilum.collective.check.RegisterMod;
+import com.serilum.collective.check.ShouldLoadCheck;
 import com.serilum.manure.neoforge.config.IntegrateNeoForgeConfig;
 import com.serilum.manure.neoforge.events.NeoForgeManureDropEvent;
 import com.serilum.manure.util.Reference;

@@ -1,9 +1,9 @@
 package com.serilum.manure.util;
 
-import com.natamus.collective.config.DuskConfig;
-import com.natamus.collective.config.DuskConfigMigration;
-import com.natamus.collective.functions.ConfigFunctions;
-import com.natamus.collective.functions.EntityFunctions;
+import com.serilum.collective.config.DuskConfig;
+import com.serilum.collective.config.DuskConfigMigration;
+import com.serilum.collective.functions.ConfigFunctions;
+import com.serilum.collective.functions.EntityFunctions;
 import com.serilum.manure.config.ConfigHandler;
 import com.serilum.manure.data.Constants;
 import com.serilum.manure.data.Variables;
